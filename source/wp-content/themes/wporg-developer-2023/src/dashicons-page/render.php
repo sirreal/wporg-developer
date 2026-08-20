@@ -1,6 +1,6 @@
 <?php
 
-namespace WordPressdotorg\Theme\Developer_2023\Block_Dashicons_Page;
+namespace WordPressdotorg\Theme\Developer_2023\Dashicons_Page;
 
 require_once dirname( __DIR__, 2 ) . '/inc/dashicons.php';
 
@@ -54,9 +54,6 @@ wp_interactivity_state(
 		},
 		'sectionAnchorHref'   => function () {
 			return '#icons-' . wp_interactivity_get_context()['section']['slug'];
-		},
-		'iconSectionLabel'    => function () {
-			return wp_interactivity_get_context()['section']['label'];
 		},
 		'eachIcon'            => function () use ( $icons ) {
 			return $icons[ wp_interactivity_get_context()['icon'] ] ?? null;
@@ -245,10 +242,4 @@ const MyDashicon = () =&gt; (
 			<p><?php _e( 'Use the .OTF version of the font for Photoshop mockups, the web-font versions won\'t work. For most accurate results, pick the "Sharp" font smoothing.', 'wporg' ); ?></p>
 		</div><!-- /#instructions -->
 	</main><!-- #main -->
-	<!-- Required for the Copy Glyph functionality -->
-	<div id="temp" style="display:none;"></div>
-	<!--
-	<script type="text/html" id="tmpl-glyphs">
-	</script>
-	-->
-</div><!-- #primary -->
+</div><!-- #content-area -->

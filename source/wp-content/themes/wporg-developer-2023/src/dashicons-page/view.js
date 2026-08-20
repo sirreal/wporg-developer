@@ -15,10 +15,6 @@ const { state } = IAPI.store( 'wporg/developer/dashicons-page', {
 			return `#icons-${ IAPI.getContext().section.slug }`;
 		},
 
-		get iconSectionLabel() {
-			return IAPI.getContext().section.label;
-		},
-
 		get eachIcon() {
 			return config.icons[ IAPI.getContext().icon ];
 		},
